@@ -1,0 +1,6 @@
+name: bootcamp-react
+services:
+  frontend:
+    image: carlosmarind/bootcamp-react
+    ports:
+      - "18080:80"
