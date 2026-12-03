@@ -1,0 +1,15 @@
+bootcamp.TU_IP_PUBLICA.nip.io {
+    handle /dummyjson/auth/* {
+        uri strip_prefix /dummyjson
+
+        reverse_proxy https://dummyjson.com {
+            header_up Host dummyjson.com
+        }
+    }
+
+    handle {
+        root * /srv
+        try_files {path} /index.html
+        file_server
+    }
+}
