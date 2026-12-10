@@ -1,6 +1,13 @@
 name: bootcamp-react
 services:
-  frontend:
+  web:
     image: carlosmarind/bootcamp-react
     ports:
-      - "18080:80"
+      - "80:80"
+      - "443:443"
+    volumes:
+      - caddy_data:/data
+    environment:
+      SITIO: ${SITIO:-http://localhost}
+volumes:
+  caddy_data:

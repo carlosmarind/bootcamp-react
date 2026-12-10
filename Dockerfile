@@ -1,4 +1,4 @@
-FROM nginx
+FROM caddy:2
 
-COPY dist/ /usr/share/nginx/html
-COPY nginx.conf /etc/nginx/conf.d/default.conf
+COPY dist/ /srv
+COPY Caddyfile /etc/caddy/Caddyfile
