@@ -1,4 +1,4 @@
-bootcamp.TU_IP_PUBLICA.nip.io {
+bootcamp.{$IP_PUBLICA}.nip.io {
     handle /dummyjson/auth/* {
         uri strip_prefix /dummyjson
 
